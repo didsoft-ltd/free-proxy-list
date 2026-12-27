@@ -1,4 +1,4 @@
-# Free Proxy List — checked every minute
+# Free Proxy List: proxies checked every minute
 
 <!-- stats:start -->
 **300 free proxies** · 54 countries · median latency 231 ms · median uptime 87% · updated **2026-12-27 03:45 UTC**
@@ -16,20 +16,20 @@
 Top countries (free proxy list): US (89) · ID (25) · BD (21) · BR (16) · GB (12) · MX (10) · IN (9) · ES (7) · CA (6) · RU (6)
 <!-- stats:end -->
 
-The same lists live at **https://free-proxy-list.net/** — sortable tables with protocol, country, anonymity and uptime filters, a page per country, and TXT / CSV / JSON downloads. This repository is their raw-file mirror.
+The same lists are on https://free-proxy-list.net/ as sortable tables you can filter by protocol, port, country, anonymity and uptime, with a page per country and TXT / CSV / JSON downloads. This repository is the raw-file mirror of those lists.
 
-Every proxy on the site is a public proxy server found on the internet and tested from our servers before it enters the list. The lists are rebuilt every minute and dead proxies are dropped on the next pass. This repository mirrors the seven public lists — plain text, `protocol://` text, JSON and CSV with the measured fields — every 30 minutes through GitHub Actions.
+Every proxy on the site is a public proxy server found on the internet and tested from our servers before it joins the list. The site rebuilds its lists every minute and drops proxies that stop answering on the next pass. This repository mirrors the seven public lists in plain text, `protocol://` text, JSON and CSV with the measured fields, refreshed every 30 minutes by GitHub Actions.
 
 ## Files
 
-Each feed in the table above comes in four files under `proxies/`:
+Each feed is published as four files in `proxies/`:
 
-- `<feed>.txt` — one `ip:port` per line, no header
-- `<feed>-protocol.txt` — one `protocol://ip:port` per line (`http://`, `socks4://`, `socks5://`)
-- `<feed>.json` — the same rows plus country, anonymity, latency, uptime, score and last check time
-- `<feed>.csv` — the same rows as a table with a header row; columns match the JSON fields, `socks-proxy` has no `https` / `google` columns, and unmeasured cells are empty
+- `<feed>.txt`: one `ip:port` per line, no header
+- `<feed>-protocol.txt`: one `protocol://ip:port` per line (`http://`, `socks4://`, `socks5://`)
+- `<feed>.json`: the same rows plus country, anonymity, latency, uptime, score and last check time
+- `<feed>.csv`: the same rows as a table with a header row. Columns match the JSON fields; `socks-proxy` has no `https` / `google` columns, and unmeasured cells are empty.
 
-The site publishes the same files under its API path `/api/<feed>.txt`, `/api/<feed>-protocol.txt`, `/api/<feed>.json` and `/api/<feed>.csv`. That API is rebuilt every minute and is always fresher than this mirror.
+The site publishes the same files at `/api/<feed>.txt`, `/api/<feed>-protocol.txt`, `/api/<feed>.json` and `/api/<feed>.csv`. Those files are rebuilt every minute, so the site API is fresher than this mirror.
 
 ## Use it
 
@@ -58,31 +58,31 @@ curl -s https://raw.githubusercontent.com/didsoft-ltd/free-proxy-list/main/proxi
 | `https` | the HTTP proxy passed an HTTPS (CONNECT) check (HTTP feeds only) |
 | `google` | the proxy passed a google.com check (HTTP feeds only) |
 | `latencyMs` | round-trip time on the last successful check, in milliseconds |
-| `uptimePct` | share of our checks this proxy has passed, 0–100 |
-| `score` | 0–100: 60% uptime + 40% latency; 300 ms or less gets the full latency share and each extra 47 ms costs one point |
+| `uptimePct` | share of our checks this proxy has passed, 0 to 100 |
+| `score` | 0 to 100: 60% uptime + 40% latency; 300 ms or less gets the full latency share, and each extra 47 ms costs one point |
 | `lastChecked` | UTC time of the last check |
 
-`latencyMs`, `uptimePct` and `score` are `null` for rows our checker has not measured yet — the same case where the site shows a dash. Values are never estimated.
+`latencyMs`, `uptimePct` and `score` are `null` for rows our checker has not measured yet, which is when the site shows a dash. We never estimate missing values.
 
 ## Where these come from
 
-**We do not own or operate these proxy servers.** They are public proxies run by strangers. Every entry passed a real check from our servers; entries that stop answering are dropped on the next pass. The lists cover HTTP, HTTPS, SOCKS4 and SOCKS5 proxies worldwide and can be filtered on the site by protocol, port, anonymity, country and uptime.
+The proxies are public servers run by strangers; we do not own or operate any of them. Every entry passed a check from our servers, and entries that stop answering are dropped on the next pass. The lists cover HTTP, HTTPS, SOCKS4 and SOCKS5 proxies worldwide.
 
 ## Warning
 
-Free proxies are slow, short-lived and sometimes run by bad actors that log or tamper with traffic. Use them for testing and research only. **Never send logged-in or sensitive traffic through a free proxy.** We verify that a proxy forwards traffic and measure its latency and uptime — nothing more. We do not audit or endorse any of them.
+Free proxies are slow, short-lived and sometimes run by bad actors that log or tamper with traffic. Use them for testing and research only, and never send logged-in or sensitive traffic through a free proxy. Our checks only confirm that a proxy forwards traffic and measure its latency and uptime. We do not audit or endorse any of the proxies listed.
 
-Needing proxies that stay up is a different problem: the site also lists paid proxy services for that.
+For proxies that stay up, the site also lists paid proxy services.
 
 ## Licence
 
-Published under CC BY 4.0 — see the `LICENSE` file in this repository. You may republish these files, ship them inside a product or train on them; the only condition is credit:
+Published under CC BY 4.0; see the `LICENSE` file in this repository. You may republish these files, ship them inside a product or train on them; the only condition is credit:
 
 ```
 Proxy data from Free Proxy List (https://free-proxy-list.net/), source repository https://github.com/didsoft-ltd/free-proxy-list, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 ```
 
-The proxies themselves belong to their operators. What is licensed is this compilation: the selection, the check results and the measured fields.
+The proxies themselves belong to their operators. The licence covers this compilation: the selection, the check results and the measured fields.
 
 ---
 
