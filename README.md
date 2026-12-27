@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25679763.svg)](https://doi.org/10.5281/zenodo.25679763)
 
+Also on Hugging Face Datasets: [didsoft-ltd/free-proxy-list](https://huggingface.co/datasets/didsoft-ltd/free-proxy-list)
+
 <!-- stats:start -->
 **300 free proxies** · 63 countries · median latency 275 ms · median uptime 90% · updated **2026-12-27 08:39 UTC**
 
