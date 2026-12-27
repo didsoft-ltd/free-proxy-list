@@ -98,7 +98,7 @@ def build_stats(datas):
     lines.append("|---|---|---|---|")
     for name, desc in FEEDS:
         files = " · ".join(
-            "[%s](proxies/%s%s)" % (suffix.lstrip("."), name, suffix)
+            "[%s](proxies/%s%s)" % (suffix.lstrip(".-") or suffix, name, suffix)
             for suffix in SUFFIXES
         )
         lines.append(
