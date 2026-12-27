@@ -1,5 +1,7 @@
 # Free Proxy List: proxies checked every minute
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25679763.svg)](https://doi.org/10.5281/zenodo.25679763)
+
 <!-- stats:start -->
 **300 free proxies** · 61 countries · median latency 366 ms · median uptime 80% · updated **2026-12-27 07:49 UTC**
 
@@ -83,6 +85,13 @@ Proxy data from Free Proxy List (https://free-proxy-list.net/), source repositor
 ```
 
 The proxies themselves belong to their operators. The licence covers this compilation: the selection, the check results and the measured fields.
+
+## Citation
+
+Every release of this repository is archived on Zenodo and minted a DOI. The concept DOI below always resolves to the latest release:
+
+```nFree Proxy List (Didsoft). Free Proxy List open dataset. Zenodo. https://doi.org/10.5281/zenodo.25679763
+```
 
 ---
 
