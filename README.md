@@ -90,7 +90,8 @@ The proxies themselves belong to their operators. The licence covers this compil
 
 Every release of this repository is archived on Zenodo and minted a DOI. The concept DOI below always resolves to the latest release:
 
-```nFree Proxy List (Didsoft). Free Proxy List open dataset. Zenodo. https://doi.org/10.5281/zenodo.25679763
+```
+Free Proxy List (Didsoft). Free Proxy List open dataset. Zenodo. https://doi.org/10.5281/zenodo.25679763
 ```
 
 ---
