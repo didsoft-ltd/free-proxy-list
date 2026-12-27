@@ -1,19 +1,19 @@
 # Free Proxy List — checked every minute
 
 <!-- stats:start -->
-**300 free proxies** · 61 countries · median latency 334 ms · median uptime 89% · updated **2026-12-27 02:47 UTC**
+**300 free proxies** · 64 countries · median latency 286 ms · median uptime 88% · updated **2026-12-27 02:50 UTC**
 
 | Feed | Files | Proxies | What it is |
 |---|---|---|---|
-| free-proxy-list | [txt](proxies/free-proxy-list.txt) · [-protocol.txt](proxies/free-proxy-list-protocol.txt) · [json](proxies/free-proxy-list.json) | 300 | All free proxies, latest 300 by check time |
-| us-proxy | [txt](proxies/us-proxy.txt) · [-protocol.txt](proxies/us-proxy-protocol.txt) · [json](proxies/us-proxy.json) | 200 | United States proxies, latest 200 |
-| uk-proxy | [txt](proxies/uk-proxy.txt) · [-protocol.txt](proxies/uk-proxy-protocol.txt) · [json](proxies/uk-proxy.json) | 100 | United Kingdom proxies, latest 100 |
-| ssl-proxy | [txt](proxies/ssl-proxy.txt) · [-protocol.txt](proxies/ssl-proxy-protocol.txt) · [json](proxies/ssl-proxy.json) | 100 | HTTP proxies that passed an HTTPS check, latest 100 |
-| google-proxy | [txt](proxies/google-proxy.txt) · [-protocol.txt](proxies/google-proxy-protocol.txt) · [json](proxies/google-proxy.json) | 100 | Proxies that passed a google.com check, latest 100 |
-| anonymous-proxy | [txt](proxies/anonymous-proxy.txt) · [-protocol.txt](proxies/anonymous-proxy-protocol.txt) · [json](proxies/anonymous-proxy.json) | 200 | Elite and anonymous proxies, latest 200 |
-| socks-proxy | [txt](proxies/socks-proxy.txt) · [-protocol.txt](proxies/socks-proxy-protocol.txt) · [json](proxies/socks-proxy.json) | 300 | SOCKS4 and SOCKS5 proxies, latest 300 |
+| free-proxy-list | [txt](proxies/free-proxy-list.txt) · [protocol.txt](proxies/free-proxy-list-protocol.txt) · [json](proxies/free-proxy-list.json) | 300 | All free proxies, latest 300 by check time |
+| us-proxy | [txt](proxies/us-proxy.txt) · [protocol.txt](proxies/us-proxy-protocol.txt) · [json](proxies/us-proxy.json) | 200 | United States proxies, latest 200 |
+| uk-proxy | [txt](proxies/uk-proxy.txt) · [protocol.txt](proxies/uk-proxy-protocol.txt) · [json](proxies/uk-proxy.json) | 100 | United Kingdom proxies, latest 100 |
+| ssl-proxy | [txt](proxies/ssl-proxy.txt) · [protocol.txt](proxies/ssl-proxy-protocol.txt) · [json](proxies/ssl-proxy.json) | 100 | HTTP proxies that passed an HTTPS check, latest 100 |
+| google-proxy | [txt](proxies/google-proxy.txt) · [protocol.txt](proxies/google-proxy-protocol.txt) · [json](proxies/google-proxy.json) | 100 | Proxies that passed a google.com check, latest 100 |
+| anonymous-proxy | [txt](proxies/anonymous-proxy.txt) · [protocol.txt](proxies/anonymous-proxy-protocol.txt) · [json](proxies/anonymous-proxy.json) | 200 | Elite and anonymous proxies, latest 200 |
+| socks-proxy | [txt](proxies/socks-proxy.txt) · [protocol.txt](proxies/socks-proxy-protocol.txt) · [json](proxies/socks-proxy.json) | 300 | SOCKS4 and SOCKS5 proxies, latest 300 |
 
-Top countries (free proxy list): ID (61) · BR (36) · BD (23) · CO (13) · BG (11) · CA (10) · US (10) · DE (7) · EC (7) · MX (7)
+Top countries (free proxy list): US (70) · ID (32) · BR (21) · IN (18) · BD (13) · VN (10) · AR (9) · TH (8) · CO (7) · MX (6)
 <!-- stats:end -->
 
 **Browse it live: <https://free-proxy-list.net/>** — the same lists as sortable tables with protocol, country, anonymity and uptime filters, a page per country, and TXT / CSV / JSON downloads. This repository is their raw-file mirror.
