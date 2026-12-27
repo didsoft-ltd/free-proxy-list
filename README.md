@@ -1,7 +1,7 @@
 # Free Proxy List — checked every minute
 
 <!-- stats:start -->
-**300 free proxies** · 58 countries · median latency 354 ms · median uptime 90% · updated **2026-12-27 02:58 UTC**
+**300 free proxies** · 61 countries · median latency 334 ms · median uptime 87% · updated **2026-12-27 02:59 UTC**
 
 | Feed | Proxies | Files | What it is |
 |---|---|---|---|
@@ -13,7 +13,7 @@
 | anonymous-proxy | 200 | [txt](proxies/anonymous-proxy.txt) · [protocol](proxies/anonymous-proxy-protocol.txt) · [json](proxies/anonymous-proxy.json) | Elite and anonymous proxies, latest 200 |
 | socks-proxy | 300 | [txt](proxies/socks-proxy.txt) · [protocol](proxies/socks-proxy-protocol.txt) · [json](proxies/socks-proxy.json) | SOCKS4 and SOCKS5 proxies, latest 300 |
 
-Top countries (free proxy list): ID (42) · CO (40) · BR (35) · BD (20) · DE (12) · EC (12) · US (12) · CL (8) · AU (7) · CA (7)
+Top countries (free proxy list): US (56) · ID (46) · IN (20) · BR (15) · CO (14) · PH (8) · PE (7) · RU (7) · VN (7) · KR (6)
 <!-- stats:end -->
 
 The same lists live at **https://free-proxy-list.net/** — sortable tables with protocol, country, anonymity and uptime filters, a page per country, and TXT / CSV / JSON downloads. This repository is their raw-file mirror.
