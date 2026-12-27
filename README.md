@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25679763.svg)](https://doi.org/10.5281/zenodo.25679763)
 
 <!-- stats:start -->
-**300 free proxies** · 61 countries · median latency 366 ms · median uptime 80% · updated **2026-12-27 07:49 UTC**
+**300 free proxies** · 63 countries · median latency 275 ms · median uptime 90% · updated **2026-12-27 08:39 UTC**
 
 | Feed | Proxies | Files | What it is |
 |---|---|---|---|
@@ -15,7 +15,7 @@
 | anonymous-proxy | 200 | [txt](proxies/anonymous-proxy.txt) · [protocol](proxies/anonymous-proxy-protocol.txt) · [json](proxies/anonymous-proxy.json) · [csv](proxies/anonymous-proxy.csv) | Elite and anonymous proxies, latest 200 |
 | socks-proxy | 300 | [txt](proxies/socks-proxy.txt) · [protocol](proxies/socks-proxy-protocol.txt) · [json](proxies/socks-proxy.json) · [csv](proxies/socks-proxy.csv) | SOCKS4 and SOCKS5 proxies, latest 300 |
 
-Top countries (free proxy list): ID (48) · US (34) · BR (16) · MX (16) · UA (15) · IN (13) · PH (10) · BD (7) · DE (7) · CO (6)
+Top countries (free proxy list): ID (54) · BR (30) · BD (28) · US (24) · CO (15) · BG (11) · RU (9) · MX (8) · DE (7) · CA (6)
 <!-- stats:end -->
 
 The same lists are on https://free-proxy-list.net/ as sortable tables you can filter by protocol, port, country, anonymity and uptime, with a page per country and TXT / CSV / JSON downloads. This repository is the raw-file mirror of those lists.
