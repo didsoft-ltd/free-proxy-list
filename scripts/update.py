@@ -94,16 +94,13 @@ def build_stats(datas):
     parts.append("updated **%s**" % updated)
     lines = [" · ".join(parts), ""]
 
-    lines.append("| Feed | Files | Proxies | What it is |")
+    lines.append("| Feed | Proxies | Files | What it is |")
     lines.append("|---|---|---|---|")
     for name, desc in FEEDS:
-        files = " · ".join(
-            "[%s](proxies/%s%s)" % (suffix.lstrip(".-") or suffix, name, suffix)
-            for suffix in SUFFIXES
-        )
+        files = " · ".join("`%s%s`" % (name, suffix) for suffix in SUFFIXES)
         lines.append(
-            "| %s | %s | %d | %s |"
-            % (name, files, datas[name]["count"], desc)
+            "| %s | %d | %s | %s |"
+            % (name, datas[name]["count"], files, desc)
         )
     lines.append("")
     lines.append(
