@@ -97,7 +97,10 @@ def build_stats(datas):
     lines.append("| Feed | Proxies | Files | What it is |")
     lines.append("|---|---|---|---|")
     for name, desc in FEEDS:
-        files = " · ".join("`%s%s`" % (name, suffix) for suffix in SUFFIXES)
+        files = " · ".join(
+            "[%s](proxies/%s%s)" % (label, name, suffix)
+            for label, suffix in (("txt", ".txt"), ("protocol", "-protocol.txt"), ("json", ".json"))
+        )
         lines.append(
             "| %s | %d | %s | %s |"
             % (name, datas[name]["count"], files, desc)
