@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Mirror the Free Proxy List (free-proxy-list.net) public feeds into this repository.
 
-Fetches the plain-text and JSON feeds of the seven free proxy lists, writes
+Fetches the plain-text, JSON and CSV feeds of the seven free proxy lists, writes
 them to proxies/, and refreshes the stats block in README.md. Standard
 library only. Run by .github/workflows/update.yml every 30 minutes.
 """
@@ -29,7 +29,7 @@ FEEDS = [
     ("anonymous-proxy", "Elite and anonymous proxies, latest 200"),
     ("socks-proxy", "SOCKS4 and SOCKS5 proxies, latest 300"),
 ]
-SUFFIXES = (".txt", "-protocol.txt", ".json")
+SUFFIXES = (".txt", "-protocol.txt", ".json", ".csv")
 
 
 def fetch(url, retries=3):
@@ -67,6 +67,14 @@ def check_text(name, suffix, raw, expected):
         )
 
 
+def check_csv(name, raw, expected):
+    lines = [ln for ln in raw.decode("utf-8").splitlines() if ln.strip()]
+    if len(lines) - 1 != expected:
+        raise RuntimeError(
+            "%s.csv has %d rows, json says %d" % (name, max(len(lines) - 1, 0), expected)
+        )
+
+
 def build_stats(datas):
     main = datas["free-proxy-list"]
     proxies = main["proxies"]
@@ -99,7 +107,12 @@ def build_stats(datas):
     for name, desc in FEEDS:
         files = " · ".join(
             "[%s](proxies/%s%s)" % (label, name, suffix)
-            for label, suffix in (("txt", ".txt"), ("protocol", "-protocol.txt"), ("json", ".json"))
+            for label, suffix in (
+                ("txt", ".txt"),
+                ("protocol", "-protocol.txt"),
+                ("json", ".json"),
+                ("csv", ".csv"),
+            )
         )
         lines.append(
             "| %s | %d | %s | %s |"
@@ -142,6 +155,7 @@ def main():
         data = parse_json(name, raw[name + ".json"])
         check_text(name, ".txt", raw[name + ".txt"], data["count"])
         check_text(name, "-protocol.txt", raw[name + "-protocol.txt"], data["count"])
+        check_csv(name, raw[name + ".csv"], data["count"])
         datas[name] = data
 
     for name, _ in FEEDS:
