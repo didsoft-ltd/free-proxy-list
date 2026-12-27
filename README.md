@@ -1,45 +1,43 @@
 # Free Proxy List — checked every minute
 
 <!-- stats:start -->
-**300 free proxies** · 64 countries · median latency 286 ms · median uptime 88% · updated **2026-12-27 02:50 UTC**
+**300 free proxies** · 62 countries · median latency 392 ms · median uptime 89% · updated **2026-12-27 02:54 UTC**
 
-| Feed | Files | Proxies | What it is |
+| Feed | Proxies | Files | What it is |
 |---|---|---|---|
-| free-proxy-list | [txt](proxies/free-proxy-list.txt) · [protocol.txt](proxies/free-proxy-list-protocol.txt) · [json](proxies/free-proxy-list.json) | 300 | All free proxies, latest 300 by check time |
-| us-proxy | [txt](proxies/us-proxy.txt) · [protocol.txt](proxies/us-proxy-protocol.txt) · [json](proxies/us-proxy.json) | 200 | United States proxies, latest 200 |
-| uk-proxy | [txt](proxies/uk-proxy.txt) · [protocol.txt](proxies/uk-proxy-protocol.txt) · [json](proxies/uk-proxy.json) | 100 | United Kingdom proxies, latest 100 |
-| ssl-proxy | [txt](proxies/ssl-proxy.txt) · [protocol.txt](proxies/ssl-proxy-protocol.txt) · [json](proxies/ssl-proxy.json) | 100 | HTTP proxies that passed an HTTPS check, latest 100 |
-| google-proxy | [txt](proxies/google-proxy.txt) · [protocol.txt](proxies/google-proxy-protocol.txt) · [json](proxies/google-proxy.json) | 100 | Proxies that passed a google.com check, latest 100 |
-| anonymous-proxy | [txt](proxies/anonymous-proxy.txt) · [protocol.txt](proxies/anonymous-proxy-protocol.txt) · [json](proxies/anonymous-proxy.json) | 200 | Elite and anonymous proxies, latest 200 |
-| socks-proxy | [txt](proxies/socks-proxy.txt) · [protocol.txt](proxies/socks-proxy-protocol.txt) · [json](proxies/socks-proxy.json) | 300 | SOCKS4 and SOCKS5 proxies, latest 300 |
+| free-proxy-list | 300 | `free-proxy-list.txt` · `free-proxy-list-protocol.txt` · `free-proxy-list.json` | All free proxies, latest 300 by check time |
+| us-proxy | 200 | `us-proxy.txt` · `us-proxy-protocol.txt` · `us-proxy.json` | United States proxies, latest 200 |
+| uk-proxy | 100 | `uk-proxy.txt` · `uk-proxy-protocol.txt` · `uk-proxy.json` | United Kingdom proxies, latest 100 |
+| ssl-proxy | 100 | `ssl-proxy.txt` · `ssl-proxy-protocol.txt` · `ssl-proxy.json` | HTTP proxies that passed an HTTPS check, latest 100 |
+| google-proxy | 100 | `google-proxy.txt` · `google-proxy-protocol.txt` · `google-proxy.json` | Proxies that passed a google.com check, latest 100 |
+| anonymous-proxy | 200 | `anonymous-proxy.txt` · `anonymous-proxy-protocol.txt` · `anonymous-proxy.json` | Elite and anonymous proxies, latest 200 |
+| socks-proxy | 300 | `socks-proxy.txt` · `socks-proxy-protocol.txt` · `socks-proxy.json` | SOCKS4 and SOCKS5 proxies, latest 300 |
 
-Top countries (free proxy list): US (70) · ID (32) · BR (21) · IN (18) · BD (13) · VN (10) · AR (9) · TH (8) · CO (7) · MX (6)
+Top countries (free proxy list): CO (30) · ID (26) · BR (21) · EC (20) · IN (16) · US (15) · MX (13) · BD (12) · UA (9) · AU (7)
 <!-- stats:end -->
 
-**Browse it live: <https://free-proxy-list.net/>** — the same lists as sortable tables with protocol, country, anonymity and uptime filters, a page per country, and TXT / CSV / JSON downloads. This repository is their raw-file mirror.
+The same lists live at **https://free-proxy-list.net/** — sortable tables with protocol, country, anonymity and uptime filters, a page per country, and TXT / CSV / JSON downloads. This repository is their raw-file mirror.
 
 Every proxy on the site is a public proxy server found on the internet and tested from our servers before it enters the list. The lists are rebuilt every minute and dead proxies are dropped on the next pass. This repository mirrors the seven public lists — plain text, `protocol://` text and JSON with the measured fields — every 30 minutes through GitHub Actions.
 
 ## Files
 
-For every feed listed above:
+Each feed in the table above comes in three files under `proxies/`:
 
-| File | Format |
-|---|---|
-| `proxies/<feed>.txt` | one `ip:port` per line, no header |
-| `proxies/<feed>-protocol.txt` | one `protocol://ip:port` per line (`http://`, `socks4://`, `socks5://`) |
-| `proxies/<feed>.json` | the same rows plus country, anonymity, latency, uptime, score and last check time |
+- `<feed>.txt` — one `ip:port` per line, no header
+- `<feed>-protocol.txt` — one `protocol://ip:port` per line (`http://`, `socks4://`, `socks5://`)
+- `<feed>.json` — the same rows plus country, anonymity, latency, uptime, score and last check time
 
-The files are copies of the site's public API (`https://free-proxy-list.net/api/<feed>.txt` and `<feed>.json`). That API is rebuilt every minute and is always fresher than this mirror.
+The site publishes the same files under its API path `/api/<feed>.txt`, `/api/<feed>-protocol.txt` and `/api/<feed>.json`. That API is rebuilt every minute and is always fresher than this mirror.
 
 ## Use it
 
 ```bash
-# raw file on GitHub
-curl -s https://raw.githubusercontent.com/didsoft-ltd/free-proxy-list/main/proxies/free-proxy-list.txt
-
-# or the live API on the site
+# latest plain list from the site API
 curl -s https://free-proxy-list.net/api/free-proxy-list.txt
+
+# same file from this repository
+curl -s https://raw.githubusercontent.com/didsoft-ltd/free-proxy-list/main/proxies/free-proxy-list.txt
 
 # JSON with the measured fields
 curl -s https://free-proxy-list.net/api/free-proxy-list.json
@@ -64,24 +62,24 @@ curl -s https://free-proxy-list.net/api/free-proxy-list.json
 
 ## Where these come from
 
-**We do not own or operate these proxy servers.** They are public proxies run by strangers. Every entry passed a real check from our servers; entries that stop answering are dropped on the next pass. The lists cover HTTP, HTTPS, SOCKS4 and SOCKS5 proxies worldwide and can be filtered on <https://free-proxy-list.net/> by protocol, port, anonymity, country and uptime.
+**We do not own or operate these proxy servers.** They are public proxies run by strangers. Every entry passed a real check from our servers; entries that stop answering are dropped on the next pass. The lists cover HTTP, HTTPS, SOCKS4 and SOCKS5 proxies worldwide and can be filtered on the site by protocol, port, anonymity, country and uptime.
 
 ## Warning
 
 Free proxies are slow, short-lived and sometimes run by bad actors that log or tamper with traffic. Use them for testing and research only. **Never send logged-in or sensitive traffic through a free proxy.** We verify that a proxy forwards traffic and measure its latency and uptime — nothing more. We do not audit or endorse any of them.
 
-Needing proxies that stay up is a different problem: see the paid services on <https://free-proxy-list.net/proxy-services.html>.
+Needing proxies that stay up is a different problem: the site also lists paid proxy services for that.
 
 ## Licence
 
-Published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see [`LICENSE`](LICENSE). You may republish these files, ship them inside a product or train on them; the only condition is credit:
+Published under CC BY 4.0 — see the `LICENSE` file in this repository. You may republish these files, ship them inside a product or train on them; the only condition is credit:
 
-```markdown
-Proxy data from [Free Proxy List](https://free-proxy-list.net/) ([source](https://github.com/didsoft-ltd/free-proxy-list)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+```
+Proxy data from Free Proxy List (https://free-proxy-list.net/), source repository https://github.com/didsoft-ltd/free-proxy-list, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 ```
 
 The proxies themselves belong to their operators. What is licensed is this compilation: the selection, the check results and the measured fields.
 
 ---
 
-*Mirrored automatically every 30 minutes by [Free Proxy List](https://free-proxy-list.net/), a Didsoft site.*
+*Mirrored automatically every 30 minutes from Free Proxy List, a Didsoft site.*
