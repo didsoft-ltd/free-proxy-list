@@ -1,0 +1,36 @@
+name: freeproxylist
+title: Free Proxy List CLI
+summary: Fetch fresh free proxies from free-proxy-list.net
+description: |
+  Zero-dependency command line client for the free proxy lists published by
+  Free Proxy List (free-proxy-list.net).
+
+  It downloads the latest JSON feed from the site and filters and sorts the
+  proxies locally by protocol, country, anonymity, HTTPS support, Google
+  access, latency and uptime. Output is ip:port lines, JSON or CSV, ready for
+  curl, browsers, scrapers and any tool that accepts proxy lists.
+
+  Free proxies are run by strangers. Use them for testing and research only
+  and never send logins, payments or other sensitive traffic through them.
+version: "1.0.0"
+base: core24
+confinement: strict
+grade: stable
+
+website: https://free-proxy-list.net/
+source-code: https://github.com/didsoft-ltd/free-proxy-list
+issues: https://github.com/didsoft-ltd/free-proxy-list/issues
+license: MIT
+
+apps:
+  freeproxylist:
+    command: bin/freeproxylist.js
+    plugs:
+      - network
+
+parts:
+  freeproxylist:
+    plugin: dump
+    source: npm
+    stage-packages:
+      - nodejs

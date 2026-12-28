@@ -1,0 +1,49 @@
+{
+  "name": "freeproxylist",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js client and CLI for the free proxy lists from free-proxy-list.net (HTTP, HTTPS, SOCKS4, SOCKS5).",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "lib/index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "freeproxylist": "bin/freeproxylist.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/didsoft-ltd/free-proxy-list.git",
+    "directory": "npm"
+  },
+  "homepage": "https://free-proxy-list.net/",
+  "bugs": {
+    "url": "https://github.com/didsoft-ltd/free-proxy-list/issues"
+  },
+  "keywords": [
+    "free proxy",
+    "free proxy list",
+    "proxy list",
+    "proxies",
+    "http proxy",
+    "https proxy",
+    "socks4",
+    "socks5",
+    "proxy api",
+    "cli"
+  ],
+  "scripts": {
+    "test": "node --test test/freeproxylist.test.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

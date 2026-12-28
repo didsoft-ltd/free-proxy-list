@@ -51,6 +51,20 @@ curl -s https://raw.githubusercontent.com/didsoft-ltd/free-proxy-list/main/proxi
 curl -s https://raw.githubusercontent.com/didsoft-ltd/free-proxy-list/main/proxies/free-proxy-list.csv
 ```
 
+## CLI (npm / Snap)
+
+A zero-dependency Node.js client and CLI live in [`npm/`](npm/). They read the live JSON feed from the site and filter and sort locally:
+
+```bash
+# print 20 freshly checked proxies, best score first
+npx freeproxylist
+
+# SOCKS5 proxies in Germany, top 10 by score
+npx freeproxylist -p socks5 -c de -n 10
+```
+
+Run `npx freeproxylist --help` for all options. The CLI code is MIT licensed; the proxy data stays CC BY 4.0.
+
 ## Fields in `proxies/*.json`
 
 | Field | Meaning |
@@ -87,6 +101,8 @@ Proxy data from Free Proxy List (https://free-proxy-list.net/), source repositor
 ```
 
 The proxies themselves belong to their operators. The licence covers this compilation: the selection, the check results and the measured fields.
+
+The Node.js client and CLI in `npm/` is licensed under the MIT License (see `npm/LICENSE`). The proxy data it downloads remains CC BY 4.0.
 
 ## Citation
 
