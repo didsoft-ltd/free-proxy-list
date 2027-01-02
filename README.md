@@ -5,7 +5,7 @@
 Also on Hugging Face Datasets: [didsoft-ltd/free-proxy-list](https://huggingface.co/datasets/didsoft-ltd/free-proxy-list)
 
 <!-- stats:start -->
-**300 free proxies** · 69 countries · median latency 360 ms · median uptime 68% · updated **2027-01-02 11:28 UTC**
+**300 free proxies** · 59 countries · median latency 312 ms · median uptime 87% · updated **2027-01-02 12:02 UTC**
 
 | Feed | Proxies | Files | What it is |
 |---|---|---|---|
@@ -17,7 +17,7 @@ Also on Hugging Face Datasets: [didsoft-ltd/free-proxy-list](https://huggingface
 | anonymous-proxy | 200 | [txt](proxies/anonymous-proxy.txt) · [protocol](proxies/anonymous-proxy-protocol.txt) · [json](proxies/anonymous-proxy.json) · [csv](proxies/anonymous-proxy.csv) | Elite and anonymous proxies, latest 200 |
 | socks-proxy | 300 | [txt](proxies/socks-proxy.txt) · [protocol](proxies/socks-proxy-protocol.txt) · [json](proxies/socks-proxy.json) · [csv](proxies/socks-proxy.csv) | SOCKS4 and SOCKS5 proxies, latest 300 |
 
-Top countries (free proxy list): ID (54) · US (37) · IN (23) · MX (18) · PK (9) · PL (9) · RU (8) · FR (7) · NL (7) · PH (7)
+Top countries (free proxy list): BR (44) · BD (29) · ID (29) · CO (25) · RU (14) · MX (11) · IN (10) · TR (9) · JP (8) · PH (7)
 <!-- stats:end -->
 
 The same lists are on https://free-proxy-list.net/ as sortable tables you can filter by protocol, port, country, anonymity and uptime, with a page per country and TXT / CSV / JSON downloads. This repository is the raw-file mirror of those lists.
